@@ -65,7 +65,6 @@ fig.tight_layout()
 fig.savefig(charts / "04_study_score.png", dpi=150)
 plt.close(fig)
 
-
 fig, axes = plt.subplots(1, 2, figsize=(12, 4))
 
 axes[0].plot(days, visitors, marker="o")
@@ -73,7 +72,6 @@ axes[0].set_title("Посещения библиотеки")
 axes[0].set_xlabel("День недели")
 axes[0].set_ylabel("Посетители, чел.")
 axes[0].grid(True)
-
 
 bars = axes[1].bar(courses, students)
 axes[1].bar_label(bars)
